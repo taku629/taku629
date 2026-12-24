@@ -15,18 +15,27 @@ I build reproducible empirical research labs, compete on Kaggle, and do competit
 
 ## Quantitative Finance & Systems Portfolio
 
-| Project | Focus | Description |
-|---------|-------|-------------|
-| [-quant-microstructure-lab-](https://github.com/taku629/-quant-microstructure-lab-) | **Microstructure / QR & QT** | Reproducible LOB microstructure research on public Binance/Tardis tick data (Phases 1–15): Stoikov micro-price, queue-aware passive simulator, spot–perp lead-lag, JAX temporal CNN vs GBDT vs Ridge, and pre-registered one-shot OOS confirmation |
-| [backtest-auditor](https://github.com/taku629/backtest-auditor) | **Backtest Integrity / QR & QD** | Deterministic look-ahead bias, survivorship bias, PBO/CSCV, DSR, and search-aware optimizer significance testing (`search_aware_test`) for trading-strategy code (CLI, pre-commit, GitHub Action, SARIF) |
-| [vol-hedging-lab](https://github.com/taku629/vol-hedging-lab) | **Volatility & Options / QT & QR** | Stochastic volatility calibration (SABR/Heston), dynamic Delta-Gamma-Vega hedging under transaction costs, and Greeks P&L attribution |
-| [rates-curve-lab](https://github.com/taku629/rates-curve-lab) | **Rates & Fixed Income / Strats** | Yield curve bootstrapping (Deposits/FRAs/Swaps), Nelson-Siegel-Svensson, DV01/Key-Rate Duration hedging, and Hull-White 1F short-rate modeling |
-| [credit-xva-lab](https://github.com/taku629/credit-xva-lab) | **Credit & XVA / Strats** | Credit risk & XVA engine: CDS hazard-rate bootstrapping, Merton structural model, Gaussian Copula CDO tranches, and IRS EE/PFE/CVA/DVA/FVA with Wrong-Way Risk & CSA collateral |
-<!-- Uncomment as soon as these repositories are switched from Private to Public:
-| [cpp-lob-engine](https://github.com/taku629/cpp-lob-engine) | **Low-Latency C++20 / QD** | Zero-allocation C++20 L3 order book & matching engine (20.6M ops/s, 43ns p50), STP, Iceberg, NASDAQ ITCH 5.0 binary parser (14.2M msgs/s), lock-free SPSC pipeline, and ASan/TSan/Zero-Alloc proofs |
-| [options-vol-hedging-lab](https://github.com/taku629/options-vol-hedging-lab) | **Options Surface & Risk / QT** | Constrained SVI, Global SSVI + Dupire local vol, American options (CRR + LSMC), Whalley-Wilmott & MV skew-delta hedging, multi-instrument DGV, and 2D Spot×Vol risk ladder |
-| [statarb-portfolio-lab](https://github.com/taku629/statarb-portfolio-lab) | **Stat-Arb & Portfolio / QR** | Cross-sectional stat-arb research lab: RMT/Ledoit-Wolf factor risk model, convex QP portfolio optimization, Almgren-Chriss execution impact, and causal P&L attribution |
--->
+### Low-Latency Systems & Infrastructure (QD / HFT)
+| Project | Description |
+|---------|-------------|
+| [cpp-lob-engine](https://github.com/taku629/cpp-lob-engine) | Zero-allocation C++20 L3 order book & matching engine (20.6M ops/s, 43ns p50), STP, Iceberg, NASDAQ ITCH 5.0 binary parser (14.2M msgs/s), L2 incremental diff feed, lock-free SPSC pipeline, verified with ASan/UBSan/TSan & 0-alloc proofs |
+| [backtest-auditor](https://github.com/taku629/backtest-auditor) | Deterministic look-ahead bias, survivorship bias, PBO/CSCV, DSR, and search-aware optimizer significance testing (`search_aware_test`) for trading strategies (CLI, pre-commit, GitHub Action, SARIF) |
+
+### Market Microstructure, Market Making & Systematic Trading (QR / QT)
+| Project | Description |
+|---------|-------------|
+| [quant-microstructure-lab](https://github.com/taku629/quant-microstructure-lab) | Reproducible LOB microstructure research on public Binance/Tardis tick data (Phases 1–15): Stoikov micro-price, queue-aware passive simulator, spot–perp lead-lag, JAX temporal CNN vs GBDT vs Ridge, and pre-registered one-shot OOS confirmation |
+| [mm-stochastic-control-lab](https://github.com/taku629/mm-stochastic-control-lab) | Optimal market-making stochastic control lab: Avellaneda-Stoikov/GLFT quoting, Hawkes self-exciting order flow MLE, VPIN/Kyle adverse selection |
+| [macro-cta-riskparity-lab](https://github.com/taku629/macro-cta-riskparity-lab) | Systematic Macro, CTA & Risk Parity lab on real 10Y multi-asset ETFs: Spinu ERC, Lopez de Prado HRP, TSMOM CTA, and Gaussian HMM regimes |
+
+### Derivatives, Fixed Income, Credit & Tail Risk (QT / Strats / Risk)
+| Project | Description |
+|---------|-------------|
+| [options-vol-hedging-lab](https://github.com/taku629/options-vol-hedging-lab) | Constrained Raw SVI, Global SSVI + Dupire local volatility, American options (CRR + LSMC), Whalley-Wilmott & MV skew-delta hedging, multi-instrument Delta-Gamma-Vega under Bates jumps, and 2D Spot×Vol MM risk ladder |
+| [vol-hedging-lab](https://github.com/taku629/vol-hedging-lab) | Stochastic volatility calibration (SABR/Heston), dynamic Delta-Gamma-Vega hedging under transaction costs, and Greeks P&L Explain |
+| [rates-curve-lab](https://github.com/taku629/rates-curve-lab) | Yield curve bootstrapping (Deposits/FRAs/Swaps), Nelson-Siegel-Svensson, DV01/Key-Rate Duration hedging, and Hull-White 1F short-rate model |
+| [credit-xva-lab](https://github.com/taku629/credit-xva-lab) | Credit risk & XVA engine: CDS hazard-rate bootstrapping, Merton structural model, Gaussian Copula CDO tranches, and IRS EE/PFE/CVA/DVA/FVA with Wrong-Way Risk & CSA collateral |
+| [tail-risk-evt-lab](https://github.com/taku629/tail-risk-evt-lab) | Extreme tail risk & FRTB engine on real 10Y US ETFs: GJR-GARCH, POT-GPD EVT VaR/ES, Kupiec/Christoffersen backtests, MES & Delta-CoVaR |
 
 ## Selected Engineering & Side Projects
 
