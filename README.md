@@ -15,10 +15,11 @@ I build reproducible empirical research labs, compete on Kaggle, and do competit
 
 ## Quantitative Finance & Systems Portfolio
 
-### Low-Latency Systems & Infrastructure (QD / HFT)
+### Low-Latency Systems & Numerical Computing (QD / HFT / Strats)
 | Project | Description |
 |---------|-------------|
 | [cpp-lob-engine](https://github.com/taku629/cpp-lob-engine) | Zero-allocation C++20 L3 order book & matching engine (20.6M ops/s, 43ns p50), STP, Iceberg, NASDAQ ITCH 5.0 binary parser (14.2M msgs/s), L2 incremental diff feed, lock-free SPSC pipeline, verified with ASan/UBSan/TSan & 0-alloc proofs |
+| [cpp-quant-pricer](https://github.com/taku629/cpp-quant-pricer) | High-performance C++20 numerical pricing & risk engine: Reverse-Mode AAD (24.3× speedup at 101 Basket Greeks), AVX2+FMA+OpenMP SIMD batch BS (167.6M opts/s, 19.2× vs NumPy), Sobol QMC + Kemna-Vorst CV, and Crank-Nicolson/Rannacher + PSOR PDE solver |
 | [backtest-auditor](https://github.com/taku629/backtest-auditor) | Deterministic look-ahead bias, survivorship bias, PBO/CSCV, DSR, and search-aware optimizer significance testing (`search_aware_test`) for trading strategies (CLI, pre-commit, GitHub Action, SARIF) |
 
 ### Market Microstructure, Market Making & Systematic Trading (QR / QT)
