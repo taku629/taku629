@@ -9,6 +9,7 @@ I build reproducible empirical research labs, compete on Kaggle, and do competit
 
 - **Kaggle — Silver Medal**: 80th / 3,947 teams, [BioHub: Cell Tracking During Development](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development)
 - **AtCoder**: [thatat](https://atcoder.jp/users/thatat), rating 1436
+- **PyPI Package**: [`backtest-leak-auditor`](https://pypi.org/project/backtest-leak-auditor/) [![PyPI](https://img.shields.io/pypi/v/backtest-leak-auditor)](https://pypi.org/project/backtest-leak-auditor/) — deterministic look-ahead, survivorship & PBO audit CLI (`pip install backtest-leak-auditor`), pre-commit hook & GitHub Action
 - **Hackathons**: [2026 Shenzhen FinTechathon (Topic E)](https://github.com/taku629/ledgerpilot) · [Qloo Agentic Hackathon](https://github.com/taku629/opening-act) · [AMD AI League](https://github.com/taku629/amd-ai-league-mc3-rag) · [Agenthon 2026](https://github.com/taku629/agenthon2026-t2-iput)
 
 <img src="https://atcoder-trophies.vercel.app/api/v1/atcoder?username=thatat" alt="AtCoder Trophies" />
@@ -20,7 +21,7 @@ I build reproducible empirical research labs, compete on Kaggle, and do competit
 |---------|-------------|
 | [cpp-lob-engine](https://github.com/taku629/cpp-lob-engine) | Zero-allocation C++20 L3 order book & matching engine (20.6M ops/s, 43ns p50), STP, Iceberg, NASDAQ ITCH 5.0 binary parser (14.2M msgs/s), L2 incremental diff feed, lock-free SPSC pipeline, verified with ASan/UBSan/TSan & 0-alloc proofs |
 | [cpp-quant-pricer](https://github.com/taku629/cpp-quant-pricer) | High-performance C++20 numerical pricing & risk engine: Reverse-Mode AAD (24.3× speedup at 101 Basket Greeks), AVX2+FMA+OpenMP SIMD batch BS (167.6M opts/s, 19.2× vs NumPy), Sobol QMC + Kemna-Vorst CV, and Crank-Nicolson/Rannacher + PSOR PDE solver |
-| [backtest-auditor](https://github.com/taku629/backtest-auditor) | Deterministic look-ahead bias, survivorship bias, PBO/CSCV, DSR, and search-aware optimizer significance testing (`search_aware_test`) for trading strategies (CLI, pre-commit, GitHub Action, SARIF) |
+| [backtest-auditor](https://github.com/taku629/backtest-auditor) ([PyPI](https://pypi.org/project/backtest-leak-auditor/)) | Deterministic look-ahead bias, survivorship bias, PBO/CSCV, DSR, and search-aware optimizer significance testing (`search_aware_test`) for trading strategies (`pip install backtest-leak-auditor`, `--static-only`, `--list-rules`, pre-commit, GitHub Action, SARIF) |
 
 ### Market Microstructure, Market Making & Systematic Trading (QR / QT)
 | Project | Description |
@@ -72,6 +73,7 @@ I build reproducible empirical research labs, compete on Kaggle, and do competit
 ## Links
 
 - GitHub: [@taku629](https://github.com/taku629)
+- PyPI: [backtest-leak-auditor](https://pypi.org/project/backtest-leak-auditor/)
 - Kaggle: [@takumuhata](https://www.kaggle.com/takumuhata)
 - AtCoder: [thatat](https://atcoder.jp/users/thatat)
 - Zenn: [@taku629](https://zenn.dev/taku629)
