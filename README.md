@@ -20,15 +20,20 @@ I build reproducible empirical research labs, compete on Kaggle, and do competit
 | Project | Description |
 |---------|-------------|
 | [cpp-lob-engine](https://github.com/taku629/cpp-lob-engine) | Zero-allocation C++20 L3 order book & matching engine (20.6M ops/s, 43ns p50), STP, Iceberg, NASDAQ ITCH 5.0 binary parser (14.2M msgs/s), L2 incremental diff feed, lock-free SPSC pipeline, verified with ASan/UBSan/TSan & 0-alloc proofs |
+| [cpp-lowlatency-lob-sim](https://github.com/taku629/cpp-lowlatency-lob-sim) | C++20 zero-heap-allocation $O(1)$ price-time LOB (`47.5M ops/s`, `20.1ns` p50, `27.1ns` p99, `4.23×` p99 reduction vs `std::map`), `alignas(64)` lock-free SPSC ring buffer (`20.4M msgs/s`), 50k-event STL bit-equivalence & 1M-msg concurrency tests |
 | [cpp-quant-pricer](https://github.com/taku629/cpp-quant-pricer) | High-performance C++20 numerical pricing & risk engine: Reverse-Mode AAD (24.3× speedup at 101 Basket Greeks), AVX2+FMA+OpenMP SIMD batch BS (167.6M opts/s, 19.2× vs NumPy), Sobol QMC + Kemna-Vorst CV, and Crank-Nicolson/Rannacher + PSOR PDE solver |
+| [pde-aad-pricing-lab](https://github.com/taku629/pde-aad-pricing-lab) | Numerical PDE & Reverse-Mode AAD pricing lab: 1D Crank-Nicolson + Rannacher smoothing, American Put PSOR free boundary, 2D Heston Douglas-Rachford ADI (`0.0107` err vs Fourier CF), and Wengert-tape AAD (`14.4×` speedup at 100 portfolio Greeks) |
 | [backtest-auditor](https://github.com/taku629/backtest-auditor) ([PyPI](https://pypi.org/project/backtest-leak-auditor/)) | Deterministic look-ahead bias, survivorship bias, PBO/CSCV, DSR, and search-aware optimizer significance testing (`search_aware_test`) for trading strategies (`pip install backtest-leak-auditor`, `--static-only`, `--list-rules`, pre-commit, GitHub Action, SARIF) |
 
 ### Market Microstructure, Market Making & Systematic Trading (QR / QT)
 | Project | Description |
 |---------|-------------|
 | [quant-microstructure-lab](https://github.com/taku629/quant-microstructure-lab) | Reproducible LOB microstructure research on public Binance/Tardis tick data (Phases 1–15): Stoikov micro-price, queue-aware passive simulator, spot–perp lead-lag, JAX temporal CNN vs GBDT vs Ridge, and pre-registered one-shot OOS confirmation |
-| [mm-stochastic-control-lab](https://github.com/taku629/mm-stochastic-control-lab) | Optimal market-making stochastic control lab: Avellaneda-Stoikov/GLFT quoting, Hawkes self-exciting order flow MLE, VPIN/Kyle adverse selection |
-| [macro-cta-riskparity-lab](https://github.com/taku629/macro-cta-riskparity-lab) | Systematic Macro, CTA & Risk Parity lab on real 10Y multi-asset ETFs: Spinu ERC, Lopez de Prado HRP, TSMOM CTA, and Gaussian HMM regimes |
+| [mm-stochastic-control-lab](https://github.com/taku629/mm-stochastic-control-lab) | Optimal market-making stochastic control lab: Avellaneda-Stoikov (`Sharpe 9.10` vs `4.60` Symmetric) & GLFT quoting, Hawkes self-exciting order flow MLE (KS $p=0.554$), and VPIN / Kyle's $\lambda$ adverse selection |
+| [ml-alpha-research-lab](https://github.com/taku629/ml-alpha-research-lab) | AFML financial ML research on real 10Y US ETFs: CUSUM sampling, Triple-Barrier labeling, Sample Uniqueness weights, Purged CPCV (`C(6,2)=15`) leakage diagnostic, Meta-Labeling (`Sharpe +0.01 → +1.10`, `MaxDD -87.1% → -15.7%`), and Purged OOS MDA |
+| [macro-cta-riskparity-lab](https://github.com/taku629/macro-cta-riskparity-lab) | Systematic Macro, CTA & Risk Parity lab on real 10Y multi-asset ETFs: Spinu ERC (`Sharpe +1.21`), López de Prado HRP (`MaxDD -10.9%`, `CrisisAlpha +7.1%`), TSMOM CTA, and 2-state Gaussian HMM regimes |
+| [rl-execution-kalman-lab](https://github.com/taku629/rl-execution-kalman-lab) | Model-free Q-Learning RL optimal execution (`-19.3%` cost vs Static Almgren-Chriss under Markov liquidity regimes) and Online Kalman Filter dynamic hedge-ratio pairs trading on real 10Y US ETFs (`-94%` OOS RMSE & `-55.6%` MaxDD vs Static OLS) |
+| [crypto-defi-arb-lab](https://github.com/taku629/crypto-defi-arb-lab) | Crypto & DeFi Quant lab on real 5Y BTC/ETH: Uniswap v3 CLMM exact pathwise LVR vs Fees, Delta-Hedged LP (`>90%` vol reduction), and regime-filtered Perp-Spot Funding-Rate Basis Carry (`Sharpe 6.11`, `MaxDD -1.26%`) |
 
 ### Derivatives, Fixed Income, Credit & Tail Risk (QT / Strats / Risk)
 | Project | Description |
