@@ -7,7 +7,7 @@
 ## English
 
 Second-year information engineering student in Tokyo, working toward quantitative trading and research.
-I build trading systems (order books, matching engines, market-data handlers, pre-trade risk) and reproducible research labs, and I report the results that didn't work as carefully as the ones that did.
+I build trading systems (order books, matching engines, market-data handlers, pre-trade risk) and reproducible research labs, and I record the results that didn't work in the same detail as the ones that did.
 Part-time, I build RAG chatbots on Azure OpenAI.
 
 ### Highlights
@@ -45,7 +45,7 @@ I also have a private OCaml trading-systems portfolio (matching engine, exchange
 ## 日本語
 
 東京の大学で情報工学を学ぶ2年生です。クオンツトレーディング・リサーチの仕事を目指しています。
-取引システム（板・マッチングエンジン・マーケットデータ処理・発注前リスク管理）や、再現できるリサーチを作っています。うまくいかなかった結果も、うまくいった結果と同じくらい丁寧に書き残すようにしています。
+取引システム（板・マッチングエンジン・マーケットデータ処理・発注前リスク管理）や、再現できるリサーチを作っています。うまくいかなかった結果も、うまくいった結果と同じ細かさで記録しています。
 アルバイトでは Azure OpenAI を使った RAG チャットボットを開発しています。
 
 ### 実績
